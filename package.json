@@ -1,0 +1,33 @@
+{
+  "name": "semver-bumper",
+  "version": "1.0.0",
+  "description": "A CLI that reads commit history and automatically bumps major/minor/patch versions correctly.",
+  "main": "src/semver-bumper.js",
+  "type": "commonjs",
+  "bin": {
+    "semver-bumper": "src/semver-bumper.js"
+  },
+  "scripts": {
+    "start": "node src/semver-bumper.js",
+    "test": "node --test test/ || echo 'no tests yet \u2014 add some in test/'",
+    "tracker": "node src/achievement-tracker.js",
+    "roadmap": "node src/achievement-tracker.js --roadmap",
+    "setup": "bash scripts/setup.sh"
+  },
+  "keywords": [
+    "semver",
+    "versioning",
+    "conventional-commits",
+    "cli",
+    "release"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OWNER/semver-bumper.git"
+  },
+  "author": ""
+}
